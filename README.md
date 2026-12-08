@@ -54,13 +54,15 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### A. KVL circuit diagram
 
-*[ Insert the KVL circuit diagram here ]*
+<img width="1600" height="1484" alt="image" src="https://github.com/user-attachments/assets/a62c76af-9180-4150-944a-551842ac851d" />
+
 
 **Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
 
-*[ Insert the KCL circuit diagram here ]*
+<img width="1600" height="1484" alt="image" src="https://github.com/user-attachments/assets/4de939c3-a20b-41e7-86e5-2a9263d52f0b" />
+
 
 **Figure 2:** KCL verification circuit
 
@@ -70,13 +72,15 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL simulation
 
-*[ Paste the Proteus KVL simulation screenshot here ]*
+<img width="841" height="697" alt="exp1 kvl" src="https://github.com/user-attachments/assets/5e0e0c1a-883f-4885-8020-dfe490770079" />
+
 
 **Figure 3:** Proteus simulation of KVL circuit
 
 ### B. KCL simulation
 
-*[ Paste the Proteus KCL simulation screenshot here ]*
+<img width="1151" height="635" alt="exp 2 kcl" src="https://github.com/user-attachments/assets/ee12ee92-9c65-497f-8549-212d639198ea" />
+
 
 **Figure 4:** Proteus simulation of KCL circuit
 
@@ -84,17 +88,11 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL – Voltage measurements
 
-| S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical |  |  |  | | |
-| Practical | | | | | |
+<img width="1599" height="414" alt="image" src="https://github.com/user-attachments/assets/661fc348-5f1f-4fec-9676-cff2614402dd" />
 
 ### B. KCL – Current measurements
 
-| S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical | | | | | | |
-| Practical | | | | | | |
+<img width="1600" height="450" alt="image" src="https://github.com/user-attachments/assets/2d73aabd-851f-4914-b06b-95136a5d8791" />
 
 ## CALCULATIONS
 
@@ -104,7 +102,7 @@ According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
-*[ Paste the KVL calculation screenshot here ]*
+
 
 **Figure 5:** KVL calculation
 
